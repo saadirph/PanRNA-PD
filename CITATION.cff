@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use PanRNA-PD in your research, please cite this software release."
+type: software
+title: "PanRNA-PD: Physics-informed PK-PD, Scaffold-Split QSAR, and Conformal PD-PINN Platform for Oral Pan-+ssRNA Antiviral Therapy"
+version: "29.1.0"
+date-released: "2026-11-29"
+license: MIT
+authors:
+  - family-names: "Haider"
+    given-names: "Sana"
+    affiliation: "Department of Pharmacy, University of Peshawar, Pakistan"
+  - family-names: "Salman"
+    given-names: "Saad"
+    affiliation: "Department of Pharmacy, University of Peshawar, Pakistan"
+  - family-names: "Ahmad"
+    given-names: "Jamal"
+    email: "jamal.ahmad.pharm-2023b@cecosian.edu.pk"
+    affiliation: "Department of Pharmacy, CECOS University of IT and Emerging Sciences, Peshawar, Pakistan"
+  - family-names: "Ullah"
+    given-names: "Sami"
+    affiliation: "Department of Pharmacy, University of Peshawar, Pakistan"
+keywords:
+  - broad-spectrum antivirals
+  - physics-informed neural networks
+  - pharmacokinetics-pharmacodynamics
+  - QSAR
+  - SARS-CoV-2
+  - dengue
+  - poliovirus
