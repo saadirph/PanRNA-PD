@@ -1,6 +1,6 @@
-# PanRNA-PD v29.1
+# PanRNA-PD
 
-Companion open-source software for *"Physics-informed PK–PD modeling defines tissue exposure and resistance thresholds for oral pan-+ssRNA antiviral therapy"* (University of Peshawar & CECOS University, Peshawar, Pakistan).
+Companion open-source software for *"Physics-informed PK–PD modeling defines tissue exposure and resistance thresholds for oral pan-+ssRNA antiviral therapy".
 
 ## Modules Included
 1. **Within-Host Target-Cell-Limited Eclipse ODE** (`panrna_pd.ode_models.simulate_within_host`) — SARS-CoV-2, Primary DENV, Secondary ADE DENV, and Poliovirus.
